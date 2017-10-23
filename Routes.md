@@ -39,8 +39,8 @@
   
 ## Frontend
   
-+    `/` - login
-+    `/` - signup
++    `/login` - login
++    `/signup` - signup
 +    `/`  - root / feed / homepage route
 +    `/feed`  - pin feed, homepage
 +    `/users/:userId`  - user profile
