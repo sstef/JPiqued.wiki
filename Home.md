@@ -9,4 +9,4 @@ Welcome to the JPiqued wiki!
 +    Component Hierarchy
 +    Sample State
 +    Routes
-+    Schema
++    [Schema][[Schema]]
