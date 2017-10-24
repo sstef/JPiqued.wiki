@@ -31,7 +31,7 @@
 ### `comments`
 +    `GET /api/pins/:pinId/comments` - return comments for pin
 +    `POST /api/pins/:pinId/comments/new` - create a comment
-+    `DELETE /api/pins/:pinId/comments/:commentId` - delete a comment
++    `DELETE /api/comments/:commentId` - delete a comment
   
 ### `follows`
 +    `PATCH /api/users/:id/follow` - follow a user
