@@ -2,7 +2,7 @@
   
 ## `users`
   
-| coulmn name   | data type  | details                   |
+| column name   | data type  | details                   |
 | ------------- |:----------:| -------------------------:|
 | `id`	        | integer    | not null, primary key     |
 |`username`	| string     | not null, indexed         |
@@ -17,7 +17,7 @@
   
 ## `pins`
   
-| coulmn name   | data type  | details                   |
+| column name   | data type  | details                   |
 | ------------- |:----------:| -------------------------:|
 | `id`	        | integer    | not null, primary key     |
 |`image_url`	| string     | not null                  |
@@ -31,7 +31,7 @@
   
 ## `boards`
   
-| coulmn name   | data type  | details                   |
+| column name   | data type  | details                   |
 | ------------- |:----------:| -------------------------:|
 | `id`	        | integer    | not null, primary key     |
 |`name`     	| string     | not null                  |
@@ -45,7 +45,7 @@
   
 ## `comments`
   
-| coulmn name   | data type  | details                   |
+| column name   | data type  | details                   |
 | ------------- |:----------:| -------------------------:|
 | `id`	        | integer    | not null, primary key     |
 |`author_id`	| integer    | not null                  |
