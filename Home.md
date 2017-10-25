@@ -2,7 +2,7 @@ Welcome to the JPiqued wiki!
 
 # JPiqued Proposal
   
-[JPiqued Heroku](https://jpiqued.herokuapp.com/) (This link is not yet active)
+[JPiqued Heroku](https://jpiqued.herokuapp.com/)
   
 +    [[MVP List]]
 +    [[Wireframes]]
