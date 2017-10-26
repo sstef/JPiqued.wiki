@@ -8,6 +8,8 @@
   
 ### `users`
 +    `GET /api/users` - returns all the user information for populating User Search
++    `GET /api/users/:id` - returns a users show page
++    `PATCH /api/users/:id/edit` - allows a user to edit their information
 +    `POST /api/users` - sign up
   
 ### `session`
@@ -18,12 +20,12 @@
 +    `GET /api/pins` - returns all pins
 +    `GET /api/pins/:id` - returns a specific pin
 +    `POST /api/pins` - creates a pin
-+    `PATCH /api/pins/:id` - edit a pin
++    `PATCH /api/pins/:id/edit` - edit a pin
 +    `DELETE /api/pins/:id` - remove a pin
   
 ### `boards`
 +    `GET /api/:userId/boards`  - returns all boards for a user
-+    `GET/api/:userId/:boardId` - returns a board
++    `GET /api/:userId/:boardId` - returns a board
 +    `POST /api/:userId/boards/new` - creates a board
 +    `PATCH /api/:userId/:boardId` - edit a board
 +    `DELETE /api/:userId/:boardId` - delete a board
