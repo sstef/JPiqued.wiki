@@ -12,7 +12,6 @@ N.B. All features will include smooth, bug-free navigation as well as adequate a
   
 4.    Profile
       * Users can create profile pages with boards to store saved pins
-      * The profile page will also display the users they follow as well as their own followers
       * Users can also include an image file for their own profile pic
   
 5.    Boards and Pins
@@ -21,7 +20,7 @@ N.B. All features will include smooth, bug-free navigation as well as adequate a
       * Users can create new pins and save pins
       * Bonus: Modal feature for pin preview
       * Pin show page as well as Board show page
-      * Users will also be able to comment on pins
+      * Bonus: Users will also be able to comment on pins
   
 6.    Follows
       * Users can follow/unfollow fellow users
